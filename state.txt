@@ -3,3 +3,7 @@ kerala
 karnataka
 pune
 maharastra
+andhrapradesh
+madhya pradesh
+bihar
+up
